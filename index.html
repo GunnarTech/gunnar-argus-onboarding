@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gunnar Argus — Onboarding</title>
+  <meta name="description" content="Connect Gunnar Argus to your Microsoft Azure and Microsoft 365 tenant for read-only security auditing.">
+  <style>
+    :root {
+      --brand: #0A5FBF;
+      --brand-dark: #084A95;
+      --ink: #0F172A;
+      --muted: #64748B;
+      --line: #E2E8F0;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --warn-bg: #FEF3C7;
+      --warn-ink: #78350F;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 24px;
+      margin-bottom: 40px;
+    }
+    .brand-row {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+    .brand {
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--brand);
+      letter-spacing: -0.01em;
+    }
+    .brand-sub {
+      font-size: 14px;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    h1 {
+      font-size: 22px;
+      font-weight: 600;
+      margin: 0;
+      color: var(--ink);
+    }
+    p { margin: 0 0 16px; }
+    .lede {
+      font-size: 17px;
+      color: var(--ink);
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 28px;
+      margin-bottom: 20px;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    .step-head {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 12px;
+    }
+    .step-num {
+      width: 32px;
+      height: 32px;
+      flex-shrink: 0;
+      border-radius: 50%;
+      background: var(--brand);
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 15px;
+    }
+    .step-title {
+      font-size: 18px;
+      font-weight: 600;
+      margin: 0;
+    }
+    .step-body { color: var(--ink); }
+    .btn {
+      display: inline-block;
+      background: var(--brand);
+      color: #fff;
+      text-decoration: none;
+      padding: 12px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 15px;
+      margin-top: 8px;
+      transition: background 0.15s ease;
+    }
+    .btn:hover { background: var(--brand-dark); }
+    .btn-secondary {
+      background: transparent;
+      color: var(--brand);
+      border: 1.5px solid var(--brand);
+    }
+    .btn-secondary:hover {
+      background: var(--brand);
+      color: #fff;
+    }
+    .deploy-img {
+      display: inline-block;
+      vertical-align: middle;
+      margin-top: 8px;
+    }
+    .perms {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+    .perms strong { color: var(--ink); }
+    .perms ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+      color: var(--muted);
+    }
+    .perms li { margin: 4px 0; }
+    .warn {
+      background: var(--warn-bg);
+      color: var(--warn-ink);
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
+      font-size: 13.5px;
+      background: var(--bg);
+      padding: 2px 6px;
+      border-radius: 4px;
+      border: 1px solid var(--line);
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+    }
+    footer a { color: var(--brand); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand-row">
+        <div class="brand">Gunnar Argus</div>
+        <div class="brand-sub">by Gunnar Tech</div>
+      </div>
+      <h1>Connect your tenant for a read-only security audit</h1>
+    </header>
+
+    <p class="lede">Gunnar Argus runs a fixed set of read-only checks against your Microsoft Azure and Microsoft 365 tenant, then produces a white-label PDF report mapped to the CIS Microsoft Azure Foundations Benchmark and UK Cyber Essentials. Onboarding takes three steps and about five minutes.</p>
+
+    <section>
+      <div class="step-head">
+        <span class="step-num">1</span>
+        <h2 class="step-title">Grant admin consent</h2>
+      </div>
+      <div class="step-body">
+        <p>A Global Administrator in your Microsoft 365 tenant clicks the button below, signs in, and approves the read-only permissions Gunnar Argus needs.</p>
+        <div class="perms">
+          <strong>What's being granted (all read-only):</strong>
+          <ul>
+            <li>Read Conditional Access policies (to verify MFA enforcement)</li>
+            <li>Read directory metadata (users, groups, role assignments)</li>
+            <li>Read sign-in audit logs (to detect legacy authentication)</li>
+            <li>Read SharePoint, Teams, and Intune policy settings</li>
+            <li>Read organisation profile</li>
+          </ul>
+          <p style="margin: 12px 0 0; color: var(--muted);">Gunnar Argus has no write permissions and cannot modify any setting, mailbox, file, or user.</p>
+        </div>
+        <a class="btn" href="https://login.microsoftonline.com/common/adminconsent?client_id=471147dd-5805-45d6-8c6e-a96a51a58c65">Grant admin consent</a>
+      </div>
+    </section>
+
+    <section>
+      <div class="step-head">
+        <span class="step-num">2</span>
+        <h2 class="step-title">Copy the Service Principal Object ID</h2>
+      </div>
+      <div class="step-body">
+        <p>After consent, an <em>Enterprise Application</em> for Gunnar Argus is created in your tenant. Copy its Object ID — you'll paste it in step 3.</p>
+        <ol>
+          <li>Open <a href="https://entra.microsoft.com/#blade/Microsoft_AAD_IAM/StartboardApplicationsMenuBlade/AllApps" target="_blank" rel="noopener">Enterprise applications</a> in the Microsoft Entra admin centre.</li>
+          <li>Search <code>Gunnar Argus</code> and open it.</li>
+          <li>On the <strong>Overview</strong> page, copy the <strong>Object ID</strong> (a GUID like <code>00000000-0000-0000-0000-000000000000</code>).</li>
+        </ol>
+      </div>
+    </section>
+
+    <section>
+      <div class="step-head">
+        <span class="step-num">3</span>
+        <h2 class="step-title">Authorise the subscription you want scanned</h2>
+      </div>
+      <div class="step-body">
+        <p>Click <em>Deploy to Azure</em>, sign in as a <strong>Subscription Owner</strong>, paste the Object ID from step 2, and pick the subscription. The template assigns Gunnar Argus the built-in <strong>Reader</strong> and <strong>Security Reader</strong> roles on that subscription. Repeat for each subscription you want scanned.</p>
+        <a href="https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FGunnar-Tech-Ltd%2Fgunnar-argus-onboarding%2Fmain%2Fonboarding.json" target="_blank" rel="noopener" class="deploy-img">
+          <img src="https://aka.ms/deploytoazurebutton" alt="Deploy to Azure" height="30">
+        </a>
+        <div class="warn">
+          <strong>If you have no Azure subscriptions</strong> (Microsoft 365–only tenant): skip step 3. Gunnar Argus will scan the Microsoft 365 / Entra ID side based on your step 1 consent.
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="step-head">
+        <span class="step-num">4</span>
+        <h2 class="step-title">Tell Gunnar Tech you're ready</h2>
+      </div>
+      <div class="step-body">
+        <p>Reply to your contact at Gunnar Tech with:</p>
+        <ul>
+          <li>Your <strong>Tenant ID</strong> (Microsoft Entra ID &gt; Overview &gt; Tenant ID)</li>
+          <li>The Object ID from step 2 (just so we can confirm a match)</li>
+          <li>A list of subscription names you authorised in step 3, if any</li>
+        </ul>
+        <p>We'll run the first scan within one business day and email you the white-label PDF report.</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>Gunnar Argus is operated by <a href="https://gunnar-tech.com">Gunnar Tech Ltd</a>. The scanner source code is private; the ARM template you deploy in step 3 is open and reviewable: <a href="https://github.com/Gunnar-Tech-Ltd/gunnar-argus-onboarding/blob/main/onboarding.json">onboarding.json on GitHub</a>.</p>
+      <p>Questions? <a href="mailto:daniel@gunnar-tech.com">daniel@gunnar-tech.com</a></p>
+    </footer>
+  </div>
+</body>
+</html>
